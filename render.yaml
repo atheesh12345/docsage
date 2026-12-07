@@ -1,0 +1,16 @@
+# Render Blueprint: New + > Blueprint > pick this repo. Render builds the Dockerfile.
+services:
+  - type: web
+    name: docsage-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false          # Render asks for the value; it is never stored in the repo
+      - key: CLOUD_PROVIDER
+        value: groq
+      - key: DEMO_MODE
+        value: "true"
+      - key: EMBED_THREADS
+        value: "1"

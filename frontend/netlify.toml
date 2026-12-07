@@ -1,0 +1,9 @@
+# Used when Netlify builds from GitHub (base directory: frontend).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
