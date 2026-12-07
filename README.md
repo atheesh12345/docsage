@@ -4,7 +4,7 @@ Point DocSage at a documentation site (or upload a PDF). It crawls the pages, in
 **with clickable citations** to the exact page each fact came from. A built-in **evaluation page** measures how
 well retrieval works, so improvements are measured instead of guessed.
 
-**Live demo:** _add your Netlify link here_ (the first load can take up to a minute while the free server wakes up)
+**Live demo:** https://docsage.netlify.app (the first load can take up to a minute while the free server wakes up)
 
 <!-- Add a demo GIF here: docs/demo.gif -->
 
