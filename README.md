@@ -8,7 +8,7 @@ well retrieval works, so improvements are measured instead of guessed.
 
 <!-- Add a demo GIF here: docs/demo.gif -->
 
-![CI](https://github.com/<your-github-id>/docsage/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/atheesh12345/docsage/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 
